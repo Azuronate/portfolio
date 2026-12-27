@@ -1,9 +1,11 @@
 # build output
 dist/
 
+# Visual Studio Code
+.vscode/
+
 # generated types
 .astro/
-.vercel/
 
 # dependencies
 node_modules/
@@ -25,3 +27,13 @@ pnpm-debug.log*
 src/content/text/branding.mdx
 src/components/Lottie.astro
 src/graveyard/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
+
+worker-configuration.d.ts
+
+.cloudflare/

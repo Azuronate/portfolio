@@ -1,26 +1,45 @@
 {
-	"extends": "astro/tsconfigs/base",
-	"include": [".astro/types/.d.ts", "**/*"],
-	"exclude": ["dist"],
-	"compilerOptions": {
-		"paths": {
-			"@src/*": [ "./src/*" ],
-			"@public/*": [ "./public/*" ],
-			"@images/*": [ "./src/images/*" ],
-			"@blog_images/*": [ "./src/images/blogs/*" ],
-			"@branding/*": [ "./src/images/branding/*" ],
-			"@personal/*": [ "./src/images/personal/*" ],
-			"@people/*": [ "./src/images/people/*" ],
-
-			"@icons/*": [ "./src/images/icons/*" ],
-			"@logos/*": [ "./src/images/icons/logos/*" ],
-			"@symbols/*": [ "./src/images/icons/symbols/*" ],
-
-			"@layouts/*": [ "./src/layouts/*" ],
-			"@pages/*": [ "./src/pages/*" ],
-			// "@components/*": [ "./src/graveyard/components/*" ],
-		},
-	"jsx": "react-jsx",
-	"jsxImportSource": "react"
-	}
+  "extends": "astro/tsconfigs/base",
+  "include": [
+    ".astro/types/.d.ts",
+    "**/*",
+    "./worker-configuration.d.ts",
+    "./.cloudflare/types/index.d.ts"
+  ],
+  "exclude": [
+    "dist"
+  ],
+  "compilerOptions": {
+    "paths": {
+      "@src/*": [
+        "./src/*"
+      ],
+      "@public/*": [
+        "./public/*"
+      ],
+      "@images/*": [
+        "./src/images/*"
+      ],
+      "@people/*": [
+        "./src/images/people/*"
+      ],
+      "@icons/*": [
+        "./src/images/icons/*"
+      ],
+      "@logos/*": [
+        "./src/images/icons/logos/*"
+      ],
+      "@symbols/*": [
+        "./src/images/icons/symbols/*"
+      ],
+      "@layouts/*": [
+        "./src/layouts/*"
+      ],
+      "@pages/*": [
+        "./src/pages/*"
+      ]
+    },
+    "jsx": "react-jsx",
+    "jsxImportSource": "react"
+  }
 }

@@ -57,11 +57,9 @@ const animation = {
 };
 
 //import { ClientRouter } from 'astro:transitions';
-import BrakePad from 'astro-vtbot/components/BrakePad.astro'
 //import { adapter } from 'astro-vtbot/animations/animation-style';
 import { AstroFont } from "astro-font";
 import '@src/config.css';
-import SpeedInsights from '@vercel/speed-insights/astro';
 //import PageOffset from 'astro-vtbot/components/PageOffset.astro';
 import { join } from 'node:path';
 
@@ -138,8 +136,6 @@ const handle = '@Azuronate';
 			  return data;
 			}
 		</script> -->
-	  
-		<SpeedInsights />
 	</head>
 	<body>
 		<main data-state={data_state} transition:name="main">
