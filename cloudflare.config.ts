@@ -1,8 +1,15 @@
 import { bindings, defineConfig } from "cf/config";
 
-export default defineConfig({
+
+export default defineConfig(({ mode }) => ({
 	worker: {
-		name: "portfolio",
+		name: mode === "preview"
+			? "portfolio-preview"
+			: "portfolio",
+		domains: mode == "preview"
+			? ["preview.ncp.dev"]
+			: ["ncp.dev", "www.ncp.dev"],
+		
 		compatibilityDate: "2026-12-17",
 		compatibilityFlags: [
 			"global_fetch_strictly_public",
@@ -16,6 +23,6 @@ export default defineConfig({
 		},
 		workersDev: false,
 		previewUrls: false,
-		domains: ["ncp.dev", "www.ncp.dev"]
-	},
-});
+
+	}
+}));
