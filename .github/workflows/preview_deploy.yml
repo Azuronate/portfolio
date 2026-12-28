@@ -1,4 +1,4 @@
-name: Deploy Preview Build to Cloudflare
+name: Preview Deploy Workflow
 
 on:
   push:
