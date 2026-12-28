@@ -1,4 +1,4 @@
-<img src="src/images/branding/logo_big.png" alt="Nathan Parker's Logo">
+<img src="src/images/logo.svg" alt="Nathan Parker's Logo">
 
 <hr>
 
