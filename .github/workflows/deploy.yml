@@ -12,8 +12,8 @@ jobs:
         contents: read
         deployments: write
     environment:
-        name: Deploy
-        url: https://ncp.dev/
+        name: Production
+        url: https://www.ncp.dev/
     name: Update 
     steps:
         - uses: actions/checkout@v6
